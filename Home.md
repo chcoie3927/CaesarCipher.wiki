@@ -8,8 +8,8 @@ Welcome to the CaesarCipher wiki!
 2) 프레임 기능 추가 및 .gitignore 파일 추가  
 3) 컴포넌트 객체 오류 해결  
 4) (Caesar) 암호화 및 복호화 기능 구현  
-5) AES암/복호화 구현  
-6) DES암/복호화 구현 -> TripleDES방식으로 변경
+5) AES암호화 및 복호화 구현  
+6) DES암호화 및 복호화 구현 -> TripleDES방식으로 변경
 
 # 문서링크
 [링크1] https://github.com/FatherSpodoKomodo/CaesarCipher
