@@ -12,4 +12,4 @@ Welcome to the CaesarCipher wiki!
 6) DES암호화 및 복호화 구현 -> TripleDES방식으로 변경  
 
 # 문서링크
-[링크1] https://github.com/FatherSpodoKomodo/CaesarCipher
+* https://github.com/FatherSpodoKomodo/CaesarCipher
