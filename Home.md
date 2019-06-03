@@ -5,5 +5,5 @@ Welcome to the CaesarCipher wiki!
 시저 암호화 알고리즘의 기능개선 및 추가
 
 ## 문서링크
-* [Caesar] (https://github.com/FatherSpodoKomodo/CaesarCipher)
+* [Caesar] https://github.com/FatherSpodoKomodo/CaesarCipher
 * [DES] https://github.com/vtgithub/encryption-algorithms
